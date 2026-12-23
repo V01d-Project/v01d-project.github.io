@@ -87,4 +87,4 @@ window.QUIZ_DATA = {
 
 ## 许可
 
-MIT，见 [LICENSE](LICENSE)。
+MIT + NO CLAUDE License (MITNC-1.0)，见 [LICENSE](LICENSE)。
